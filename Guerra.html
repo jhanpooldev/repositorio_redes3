@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Perfil - Dashboard</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #0b0f1a;
+      color: white;
+    }
+
+    .sidebar {
+      width: 250px;
+      background: #111827;
+      min-height: 100vh;
+    }
+
+    .sidebar a {
+      color: #9ca3af;
+      text-decoration: none;
+      display: block;
+      padding: 12px;
+      border-radius: 8px;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background: #2563eb;
+      color: white;
+    }
+
+    .main-content {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .card-custom {
+      background: #0f172a;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .topbar {
+      background: #111827;
+      padding: 10px 20px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .carousel-item {
+      height: 300px;
+    }
+
+    .carousel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #2563eb;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="d-flex">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar p-3">
+    <h4 class="mb-4">👨‍💻 Mi Perfil</h4>
+
+    <a href="#" class="active">Inicio</a>
+    <a href="#">Sobre mí</a>
+    <a href="#">Habilidades</a>
+    <a href="#">Proyectos</a>
+
+    <hr>
+
+    <button class="btn btn-primary w-100">Contactar</button>
+  </div>
+
+  <!-- CONTENIDO -->
+  <div class="main-content">
+
+    <!-- TOPBAR -->
+    <div class="topbar d-flex justify-content-between">
+      <h5>Dashboard Personal</h5>
+      <span>Online 🟢</span>
+    </div>
+
+    <!-- PERFIL -->
+    <div class="card-custom text-center">
+      <img src="https://i.pravatar.cc/150" class="profile-img mb-3">
+      <h4>Tu Nombre Aquí</h4>
+      <p>Estudiante de Ingeniería de Sistemas 💻</p>
+    </div>
+
+    <!-- SOBRE MI -->
+    <div class="card-custom">
+      <h5>Sobre mí</h5>
+      <p>
+        Soy estudiante apasionado por la tecnología, desarrollo de software y bases de datos.
+        Me gusta crear aplicaciones modernas y aprender nuevas herramientas.
+      </p>
+    </div>
+
+    <!-- HABILIDADES -->
+    <div class="card-custom">
+      <h5>Habilidades</h5>
+
+      <p>HTML</p>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-primary" style="width: 90%"></div>
+      </div>
+
+      <p>CSS</p>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-success" style="width: 80%"></div>
+      </div>
+
+      <p>Java / SQL</p>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-warning" style="width: 75%"></div>
+      </div>
+    </div>
+
+    <!-- CARRUSEL PROYECTOS -->
+    <div class="card-custom">
+      <h5>Mis Proyectos</h5>
+
+      <div id="carouselProyectos" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://via.placeholder.com/800x300?text=Proyecto+1">
+          </div>
+          <div class="carousel-item">
+            <img src="https://via.placeholder.com/800x300?text=Proyecto+2">
+          </div>
+          <div class="carousel-item">
+            <img src="https://via.placeholder.com/800x300?text=Proyecto+3">
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselProyectos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselProyectos" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
